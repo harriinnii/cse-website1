@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alumni Relations | CSE Department</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* Page-scoped styles so we don't affect other pages */
+    .alumni-page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 16px;
+      font-family: Arial, sans-serif;
+      line-height: 1.55;
+    }
+
+    .alumni-page h1,
+    .alumni-page h2,
+    .alumni-page h3 {
+      color: #003366;
+      margin: 8px 0 6px;
+      line-height: 1.25;
+    }
+
+    .alumni-page p { margin: 6px 0; }
+    .alumni-page ul { margin: 6px 0 0 1.1rem; }
+    .alumni-page li { margin: 4px 0; }
+
+    /* Compact banner */
+    .alumni-banner {
+      position: relative;
+      background: url("https://www.ssn.edu.in/wp-content/uploads/2019/07/alumni-banner.jpg") center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 36px 14px; /* tighter than before */
+    }
+    .alumni-banner h1 { margin: 0 0 6px; font-size: 1.9rem; }
+    .alumni-banner p { margin: 0; font-size: 1rem; opacity: 0.95; }
+
+    /* Tight section spacing */
+    .alumni-section { margin: 0px 0; }
+
+    /* Small stats strip */
+    .stats-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 10px;
+      margin: 12px 0 16px;
+    }
+    .stat-box {
+      background: #f3f6fb;
+      border: 1px solid #e5ecf7;
+      border-radius: 10px;
+      padding: 12px;
+      text-align: center;
+    }
+    .stat-num { font-size: 1.4rem; font-weight: 700; color: #003366; }
+    .stat-label { font-size: 0.9rem; color: #365c85; }
+
+    /* Split intro (image + text) */
+    .intro-split {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    .intro-split img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.07);
+    }
+    @media (max-width: 800px) {
+      .intro-split { grid-template-columns: 1fr; }
+      .intro-split img { height: 180px; }
+    }
+
+    /* Cards with images */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 12px;               /* tighter */
+      margin-top: 8px;
+    }
+    .card {
+      background: #fff;
+      border: 1px solid #e9eef6;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,.05);
+    }
+    .card img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      display: block;
+    }
+    .card-body {
+      padding: 12px;
+    }
+    .card-body h3 { margin-top: 0; font-size: 1.05rem; }
+    .card-body p { font-size: 0.95rem; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 8px 12px;
+      background-color: #003366;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      transition: transform .15s ease, background-color .2s ease;
+    }
+    .btn:hover { background-color: #0a4a97; transform: translateY(-1px); }
+
+    /* Compact gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+      margin-top: 8px;
+    }
+    .gallery img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.06);
+    }
+
+    /* CTA strip */
+    .cta {
+      background: #f1f6ff;
+      border: 1px solid #e3edff;
+      padding: 14px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .cta p { margin: 0; }
+  </style>
+</head>
+<body>
+  <!-- Shared Header (from your site) -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <img src="https://images.seeklogo.com/logo-png/31/1/ssn-logo-png_seeklogo-310288.png" alt="SSN Logo" class="logo-img">
+          <div class="logo-text">
+            <h1>Computer Science & Engineering</h1>
+            <p>SSN College of Engineering</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="infrastructure.html">Infrastructure</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="scholarships.html">Scholarships</a></li>
+            <li><a href="student-corner.html">Students</a></li>
+            <li><a href="examinations.html">Examinations</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="alumni.html" class="active">Alumni</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Compact Banner -->
+  <div class="alumni-banner">
+    <h1 style="color:#365c85">Alumni Relations Office</h1>
+    <p style="color:#365c85">Connecting SSN alumni with opportunities, mentorship, and community</p>
+  </div>
+
+  <!-- Main Content -->
+  <main class="alumni-page">
+
+    <!-- Quick Stats (tight spacing) -->
+    <section class="alumni-section">
+      <div class="stats-strip">
+        <div class="stat-box">
+          <div class="stat-num">25k+</div>
+          <div class="stat-label">Global Alumni</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">30+</div>
+          <div class="stat-label">City Chapters</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">150+</div>
+          <div class="stat-label">Annual Events</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome (image + text) -->
+    <section class="alumni-section">
+      <div class="intro-split">
+        <img src="https://images.pexels.com/photos/1181396/pexels-photo-1181396.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Alumni networking">
+        <div>
+          <h2>Welcome Alumni!</h2>
+          <p>The Alumni Relations Office at SSN College of Engineering fosters connections, creates networking opportunities, and helps alumni engage meaningfully with their alma mater.</p>
+          <p>Join the alumni portal, mentor students, and be part of reunions and industry connects across the globe.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Objectives -->
+    <section class="alumni-section">
+      <h2>Our Objectives</h2>
+      <ul>
+        <li>Facilitate alumni networking across batches and disciplines.</li>
+        <li>Engage alumni in academics, research, and placement activities.</li>
+        <li>Provide career support and mentorship opportunities.</li>
+        <li>Celebrate alumni achievements and contributions to society.</li>
+        <li>Organize reunions, guest lectures, and industry connect events.</li>
+      </ul>
+    </section>
+
+    <!-- Key Initiatives (cards with images) -->
+    <section class="alumni-section">
+      <h2>Key Initiatives</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Alumni Portal">
+          <div class="card-body">
+            <h3>Alumni Portal</h3>
+            <p>Connect with thousands of SSN alumni worldwide. Stay updated with news, jobs, and events.</p>
+            <a href="https://alumni.ssn.edu.in" target="_blank" class="btn">Join Portal</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Mentorship">
+          <div class="card-body">
+            <h3>Mentorship Programs</h3>
+            <p>Senior alumni mentor students and fresh graduates with career and higher studies guidance.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184665/pexels-photo-3184665.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Alumni Events">
+          <div class="card-body">
+            <h3>Alumni Events</h3>
+            <p>Reunions, webinars, and department meetups to strengthen alumni ties with the institution.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Giving Back">
+          <div class="card-body">
+            <h3>Giving Back</h3>
+            <p>Support scholarships, endowments, and research at SSN through alumni contributions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Compact Gallery -->
+    <section class="alumni-section">
+      <h2>Alumni Moments</h2>
+      <div class="gallery">
+        <img src="https://images.pexels.com/photos/1708923/pexels-photo-1708923.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Reunion event">
+        <img src="https://images.pexels.com/photos/1595391/pexels-photo-1595391.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Guest lecture">
+        <img src="https://images.pexels.com/photos/716281/pexels-photo-716281.jpeg?auto=compress&cs=tinysrgb&w=1200&h=800&fit=crop" alt="Networking meetup">
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="alumni-section">
+      <div class="cta">
+        <p><strong>Get Involved:</strong> We welcome alumni to engage with SSN through mentoring, placements, and collaborations.</p>
+        <a href="mailto:alumni@ssn.edu.in" class="btn">Contact Alumni Office</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Computer Science & Engineering Department, SSN College of Engineering.</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Internship & Placement Experiences | CSE Department</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      background: #f0f4f8;
+    }
+    header {
+      background-color: #003366;
+      color: white;
+      padding: 15px 0;
+    }
+    header h1 {
+      margin: 0;
+      text-align: center;
+    }
+    nav {
+      text-align: center;
+      margin-top: 10px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a.active {
+      text-decoration: underline;
+    }
+    .banner {
+      background: url("https://www.ssn.edu.in/wp-content/uploads/2022/08/placements-banner.jpg") no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 60px 15px;
+    }
+    .banner h1 {
+      font-size: 2rem;
+      margin: 0;
+    }
+    .banner p {
+      margin-top: 5px;
+      font-size: 1rem;
+    }
+    main {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+    }
+    h2 {
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      background: linear-gradient(135deg, #ffffff, #e0f7fa);
+      border-radius: 12px;
+      padding: 1rem;
+      box-shadow: 0 8px 20px rgba(0, 102, 204, 0.25);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0, 102, 204, 0.35);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #003366;
+      font-size: 1.2rem;
+    }
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      padding: 0.5rem 1rem;
+      background-color: #003366;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-size: 0.9rem;
+      transition: background-color 0.3s;
+    }
+    .btn:hover {
+      background-color: #0055a5;
+    }
+    .chart-container {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+      margin-bottom: 2rem;
+    }
+    footer {
+      text-align: center;
+      background-color: #003366;
+      color: white;
+      padding: 15px 0;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Computer Science & Engineering - SSN College of Engineering</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="placements.html">Placements</a>
+      <a href="experiences.html" class="active">Experiences</a>
+      <a href="student-corner.html">Students</a>
+      <a href="alumni.html">Alumni</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="banner">
+    <h1 style="color:#0055a5">Internship & Placement Experiences</h1>
+    <p style="color:#0055a5">Learn from seniors – interview tips, internship journeys, and career stories</p>
+  </div>
+
+  <main>
+    <section>
+      <h2>Featured Experiences</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Google Internship – Ananya Mehta (CSE 2024)</h3>
+          <p>Ananya shares her journey of cracking Google’s internship process, preparing for multiple coding rounds, solving challenging algorithms on LeetCode, and excelling in mock interviews conducted by peers.</p>
+          
+        </div>
+        <div class="card">
+          <h3>Amazon SDE Role – Varun Reddy (CSE 2023)</h3>
+          <p>Varun describes his Amazon placement experience, preparing for behavioral rounds, system design interviews, and using online resources and group discussions to strengthen problem-solving skills.</p>
+          
+        </div>
+        <div class="card">
+          <h3>Infosys Internship – Priyanka Singh (CSE 2024)</h3>
+          <p>Priyanka discusses her internship project at Infosys, applying theoretical knowledge to real-world tasks, working collaboratively in teams, and how this shaped her career decisions.</p>
+          
+        </div>
+        <div class="card">
+          <h3>Microsoft Interview – Karthik Sharma (CSE 2022)</h3>
+          <p>Karthik shares his preparation strategy for Microsoft interviews, tackling coding challenges, system design problems, and behavioral questions while sharing resources that helped him succeed.</p>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="chart-container">
+      <h2>Placements by Company</h2>
+      <canvas id="placementChart"></canvas>
+    </section>
+
+    <section>
+      <h2>Share Your Experience</h2>
+      <p>Are you an SSN alumnus or a recently placed student? Share your journey with us and help juniors prepare better!</p>
+      <a href="mailto:placement@ssn.edu.in" class="btn">Submit Your Story</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Computer Science & Engineering Department, SSN College of Engineering.</p>
+  </footer>
+
+  <script>
+    const ctx = document.getElementById('placementChart').getContext('2d');
+    const placementChart = new Chart(ctx, {
+      type: 'bar',
+      data: {
+        labels: ['Google', 'Amazon', 'Infosys', 'Microsoft', 'TCS', 'Adobe'],
+        datasets: [{
+          label: 'Number of Students Placed',
+          data: [12, 15, 10, 8, 20, 5],
+          backgroundColor: [
+            '#4285F4',
+            '#FF9900',
+            '#00BFFF',
+            '#F25022',
+            '#29A745',
+            '#FF1F77'
+          ],
+          borderRadius: 5
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { display: false },
+          tooltip: { enabled: true }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: { stepSize: 5 }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>

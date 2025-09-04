@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty - Computer Science & Engineering Department</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+</head>
+<body>
+     <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="https://images.seeklogo.com/logo-png/31/1/ssn-logo-png_seeklogo-310288.png" alt="SSN Logo" class="logo-img">
+                    <div class="logo-text">
+                        <h1>Computer Science & Engineering</h1>
+                        <p>SSN College of Engineering</p>
+                    </div>
+                </div>
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li><a href="index.html" class="active">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                        <li><a href="research.html">Research</a></li>
+                        <li><a href="placements.html">Placements</a></li>
+                        <li><a href="scholarships.html">Scholarships</a></li>
+                        <li><a href="student-corner.html">Students</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <button class="nav-toggle" aria-label="Toggle navigation">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Our Faculty</h1>
+                <p>Dedicated educators and researchers shaping the future of technology</p>
+            </div>
+        </section>
+
+        <!-- Faculty Search & Filter -->
+        <section class="faculty-search">
+            <div class="container">
+                <div class="search-controls">
+                    <div class="search-bar">
+                        <input type="text" id="faculty-search" placeholder="Search faculty by name or expertise..." aria-label="Search faculty">
+                        <button type="button" id="search-btn" aria-label="Search">🔍</button>
+                    </div>
+                    <div class="filter-controls">
+                        <label for="designation-filter">Filter by Designation:</label>
+                        <select id="designation-filter" aria-label="Filter by designation">
+                            <option value="">All Designations</option>
+                            <option value="Professor">Professor</option>
+                            <option value="Associate Professor">Associate Professor</option>
+                            <option value="Assistant Professor">Assistant Professor</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Faculty Grid -->
+        <section class="faculty-grid-section">
+            <div class="container">
+                <div class="faculty-grid" id="faculty-grid">
+                    <!-- Faculty cards will be populated by JavaScript -->
+                </div>
+                <div class="no-results" id="no-results" style="display: none;">
+                    <p>No faculty members found matching your search criteria.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="faculty.html">Faculty</a></li>
+                        <li><a href="infrastructure.html">Infrastructure</a></li>
+                        <li><a href="research.html">Research</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="#">B.Tech CSE</a></li>
+                        <li><a href="#">M.Tech CSE</a></li>
+                        <li><a href="#">PhD Programs</a></li>
+                        <li><a href="#">Research</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📧 cse@ssn.edu.in</li>
+                        <li>📞 +91-44-2745-1234</li>
+                        <li>📍 Chennai, Tamil Nadu</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">📘</a>
+                        <a href="#" class="social-link" aria-label="Twitter">🐦</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">💼</a>
+                        <a href="#" class="social-link" aria-label="YouTube">📺</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Computer Science & Engineering Department, SSN College of Engineering. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/faculty-filter.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Scholarships – SSN College of Engineering</title>
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      color: #091018;
+    }
+
+    header {
+      background: #003366;
+      padding: 100px 20px;
+      text-align: center;
+      color: white;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #003366;
+      border-left: 5px solid #003366;
+      padding-left: 10px;
+      margin-top: 40px;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin-top: 0;
+      color: #1e4e79;
+    }
+
+    /* Stats */
+    .stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      margin: 30px 0;
+    }
+
+    .stat {
+      flex: 1 1 200px;
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .stat h3 {
+      margin: 0;
+      font-size: 2rem;
+    }
+
+    .stat p {
+      margin: 5px 0 0;
+    }
+
+    /* Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 30px 0;
+      background: white;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    table th, table td {
+      padding: 15px;
+      text-align: left;
+      border-bottom: 1px solid #ddd;
+    }
+
+    table th {
+      background: #1e4e79;
+      color: white;
+    }
+
+    table tr:hover {
+      background: #f1f5f9;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #003366;
+      color: white;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-content">
+        <div class="logo">
+          <img src="https://images.seeklogo.com/logo-png/31/1/ssn-logo-png_seeklogo-310288.png"
+               alt="SSN Logo" class="logo-img">
+          <div class="logo-text">
+            <h1>Computer Science & Engineering</h1>
+            <p>SSN College of Engineering</p>
+          </div>
+        </div>
+        <nav class="nav">
+          <ul class="nav-list">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="faculty.html">Faculty</a></li>
+            <li><a href="infrastructure.html">Infrastructure</a></li>
+            <li><a href="research.html">Research</a></li>
+            <li><a href="placements.html">Placements</a></li>
+            <li><a href="scholarships.html">Scholarships</a></li>
+            <li><a href="student-corner.html">Students</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Scholarship Banner -->
+  <div style="background-color: #003366; padding: 20px;">
+    <center><h1 style="color: white;">Scholarships at SSN</h1></center>
+  </div>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Intro -->
+    <section>
+      <h2>Why Scholarships at SSN?</h2>
+      <p>
+        SSN believes in nurturing talent and supporting students from all walks of life.
+        Over <strong>₹4 Crores</strong> are awarded every year in scholarships to encourage
+        academic brilliance, support rural students, and promote excellence in sports and research.
+      </p>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats">
+      <div class="stat">
+        <h3>₹4 Cr+</h3>
+        <p>Scholarships Awarded Annually</p>
+      </div>
+      <div class="stat">
+        <h3>500+</h3>
+        <p>Students Benefitted</p>
+      </div>
+      <div class="stat">
+        <h3>25</h3>
+        <p>Rural Students (SPURS) Every Year</p>
+      </div>
+      <div class="stat">
+        <h3>100+</h3>
+        <p>Alumni Sponsored Scholarships</p>
+      </div>
+    </section>
+
+    <!-- Types of Scholarships -->
+    <section>
+      <h2>Types of Scholarships</h2>
+      <div class="cards">
+        <div class="card">
+          <img src="https://scholarship-positions.com/wp-content/uploads/2022/06/B.Tech-Merit-Scholarships-for-International-Students-at-Karunya-Institute-of-Technology-and-Sciences-India-1024x597.png"
+               alt="Merit Scholarships">
+          <div class="card-content">
+            <h3>Merit Scholarships</h3>
+            <p>Awarded to students with exceptional academic performance in school and college exams.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.J1e83dHlnTxP-j6TVKYnugHaEK"
+               alt="Merit cum Means">
+          <div class="card-content">
+            <h3>Merit-cum-Means</h3>
+            <p>For bright students from economically weaker backgrounds who need financial support.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.tTigXPZhfBnc3NpjSas2UgHaCj"
+               alt="SPURS">
+          <div class="card-content">
+            <h3>SPURS Program</h3>
+            <p>Scholarship for Potential Undergraduate Rural Students – 25 toppers from govt schools every year.</p>
+          </div>
+        </div>
+        <div class="card">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.h9XZ4rA_1tKlKFPoeXyRTgHaEK"
+               alt="Sports Scholarships">
+          <div class="card-content">
+            <h3>Sports Scholarships</h3>
+            <p>For students excelling in sports at state, national or international levels.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scholarship Overview -->
+    <section>
+      <h2>Scholarship Overview</h2>
+      <table>
+        <tr>
+          <th>Scholarship</th>
+          <th>Eligibility</th>
+          <th>Benefit</th>
+        </tr>
+        <tr>
+          <td>Merit Scholarship</td>
+          <td>Top scorers in Plus Two / College exams</td>
+          <td>Full / Partial Tuition Fee Waiver</td>
+        </tr>
+        <tr>
+          <td>SPURS</td>
+          <td>25 Rural Govt School Toppers</td>
+          <td>Full fee waiver + bridge courses</td>
+        </tr>
+        <tr>
+          <td>Sports</td>
+          <td>National/International level players</td>
+          <td>Scholarships up to full fee waiver</td>
+        </tr>
+        <tr>
+          <td>Alumni (SAS)</td>
+          <td>Needy & meritorious students</td>
+          <td>Funded by SSN Alumni Association</td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 SSN College of Engineering | Scholarships Office
+  </footer>
+
+</body>
+</html>
